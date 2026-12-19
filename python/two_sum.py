@@ -3,7 +3,7 @@
 # Language: python3
 # Link: https://leetcode.com/problems/two-sum/
 # Synced by: LinkCode
-# Date: 18/12/2026, 12:28:13
+# Date: 19/12/2026, 19:19:00
 # ======================================
 
 
